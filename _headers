@@ -1,0 +1,6 @@
+/index_files/*.js
+  Content-Type: application/javascript; charset=utf-8
+/index_files/*.css
+  Content-Type: text/css; charset=utf-8
+/*.html
+  Cache-Control: no-cache
